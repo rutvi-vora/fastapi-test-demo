@@ -1,0 +1,9 @@
+FROM python3.12
+
+ENV PYTHONBUFFERED
+
+WORKDIR .
+
+COPY . .
+
+CMD ["uvicorn", "run", "8000:8000"]
